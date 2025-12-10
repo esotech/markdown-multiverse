@@ -1,0 +1,10 @@
+
+# Contextuate - AI task tracking (user-specific)
+docs/ai/tasks/
+
+# Contextuate - Framework files
+docs/ai/.contextuate/
+
+# Contextuate - Generated Artifacts (DO NOT EDIT)
+GEMINI.md
+.gemini/
